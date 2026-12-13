@@ -1,0 +1,74 @@
+{
+  "title": "Choose the visual world for cufbs.com",
+  "question": "The roll assigned the Faculty Notice Board. Keep it, take an alternate, or re-roll.",
+  "options": [
+    {
+      "id": "assigned", "kind": "assigned", "label": "The Faculty Notice Board", "kicker": "THE ROLL",
+      "lineage": "Bangladeshi university notice boards and office circulars: typed memos, reference numbers, round seals, red LAST DATE stamps",
+      "thesis": "FBS speaks the way the faculty actually announces things: every recruitment drive, event and deadline is an official circular, pinned, stamped and signed. When the date passes, it gets stamped CLOSED.",
+      "palette": ["#141414", "#f1f1ec", "#d7141a", "#4a3b8c"],
+      "materials": ["typed bond-paper circulars", "rubber-stamp ink in red and violet", "black lacquered board with brass pins"],
+      "viewport": "The homepage is the club's glass-front board on black. The live circular takes the top-left two-thirds: 'Recruitment 2026: Interviews in progress', with a memo ref, a red LAST DATE stamp and a typed countdown, plus the primary action set as the circular's signed instruction. Event notices are pinned beside it at smaller sizes, overlapping slightly.",
+      "risk": "If the paper turns cream or the stamps get decorative, it reads as nostalgia instead of a working board.",
+      "raised": [
+        {"from": "challenger-rietveld", "raise": "Colour is rationed to state: red stamp ink appears only on live deadlines and closed stamps, never as decoration."},
+        {"from": "challenger-hypercard", "raise": "Every notice is an addressable card with its own URL and memo number, so links shared on Facebook land on that exact circular."},
+        {"from": "challenger-darkroom", "raise": "Deadlines are irreversible marked points: past their date, notices are visibly stamped CLOSED and move to the archive drawer."}
+      ]
+    },
+    {
+      "id": "model-pick", "kind": "pick", "label": "The CU Shuttle Train", "kicker": "IMPECCABLE’S PICK",
+      "lineage": "Chittagong University's shuttle train, whose carriages student groups paint as their own",
+      "thesis": "FBS is a painted carriage on the line every CU student rides. Events are departures, recruitment is boarding, and deadlines are the last train.",
+      "palette": ["#0f3d2e", "#f4c430", "#d7141a", "#111111"],
+      "materials": ["hand-painted carriage panels", "station departure board", "rail ticket stock"],
+      "viewport": "A departure board leads: the next FBS events as departures with countdowns, the recruitment 'train' boarding now, and the FBS carriage as the painted frame.",
+      "risk": "Instantly familiar to CU students, which is its strength, but painted-carriage art easily tips into costume. It is also the most obvious local reference."
+    },
+    {
+      "id": "challenger-rietveld", "kind": "challenger", "catalogId": "design-canon-rietveld-sliding-house", "label": "Rietveld Sliding House", "verdict": "declined",
+      "lineage": "De Stijl house of sliding planes", "palette": ["#ffffff", "#9a9a9a", "#111111", "#d7141a"], "materials": ["sliding primary planes", "black frame lines"],
+      "case": "The sliding planes could carry the recruitment/events season switch, but FBA students don't recognise themselves in it, and the club reads as an architecture studio.",
+      "kept": "Colour rationed to the edges that change state."
+    },
+    {
+      "id": "challenger-hypercard", "kind": "challenger", "catalogId": "medium-native-hypercard-stack-shoebox", "label": "HyperCard Stack", "verdict": "declined",
+      "lineage": "1-bit HyperCard stacks", "palette": ["#ffffff", "#000000"], "materials": ["1-bit dither", "painted buttons"],
+      "case": "Retro-computing nostalgia means nothing to this audience, and it hides deadlines.",
+      "kept": "Every card is addressable, and back retraces your trail."
+    },
+    {
+      "id": "challenger-darkroom", "kind": "challenger", "catalogId": "signals-instruments-darkroom-safelight-bay", "label": "Darkroom Safelight", "verdict": "declined",
+      "lineage": "photo printing darkroom", "palette": ["#c46a12", "#2a2a2a"], "materials": ["amber safelight", "test strips"],
+      "case": "Atmospheric, but amber-on-black fights the red-and-black logo and slows down recruitment.",
+      "kept": "Irreversible marked points: past the line, the result is fixed."
+    },
+    {
+      "id": "challenger-accretion", "kind": "challenger", "catalogId": "galaxies-nebulae-deep-time-accretion-disk-threshold", "label": "Accretion Disk Threshold", "verdict": "declined",
+      "lineage": "black-hole event horizon", "palette": ["#000000", "#cfe3ff", "#c0392b", "#e0b04a"], "materials": ["shader light", "orbit rings"],
+      "case": "A deadline as an event horizon is clever, but it's cosmic spectacle with no tie to a faculty club, and heavy on mobile data.",
+      "kept": "The threshold as a single, visible moment."
+    },
+    {
+      "id": "challenger-lowbrow", "kind": "challenger", "catalogId": "pop-culture-shelf-lowbrow-gallery-panel", "label": "Lowbrow Gallery Panel", "verdict": "declined",
+      "lineage": "airbrushed lowbrow art", "palette": ["#e6332a", "#111111", "#f2c12e"], "materials": ["candy lacquer", "black outline"],
+      "case": "The crowded tableau buries the one deadline that matters, and its tone is wrong for a faculty society.",
+      "kept": "Total coverage: no unpainted corner."
+    },
+    {
+      "id": "challenger-silk", "kind": "challenger", "catalogId": "generative-art-computational-color-chord-counterpoint", "label": "Silk Canopy Chords", "verdict": "declined",
+      "lineage": "translucent courtyard banners", "palette": ["#2b3a8c", "#9c2a2a", "#e3a21a", "#ffffff"], "materials": ["translucent silk", "overlap chords"],
+      "case": "Beautiful, but abstract colour states don't explain a club.",
+      "kept": "Overlapping states labelled beyond colour."
+    }
+  ],
+  "reroll": {"registers": ["safer", "bolder"]},
+  "canon": true,
+  "canonCard": {
+    "kind": "canon", "label": "The standard club website",
+    "thesis": "What student clubs usually ship, done well: a photo hero of members, an events grid, a panel grid and a join button.",
+    "palette": ["#ffffff", "#141414", "#d7141a"], "materials": ["clean grid", "event photography"],
+    "viewport": "A full-width group photo with 'FBA Business Society' and a Join button, with event cards below.",
+    "risk": "Interchangeable with every other university club site."
+  }
+}

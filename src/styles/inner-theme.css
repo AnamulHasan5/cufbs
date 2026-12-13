@@ -1,0 +1,158 @@
+/* Keep the homepage composition intact. Inner pages use its paper as the canvas,
+   with warmer panels, house-red accents and a quieter footer. */
+body:not(:has(.home-hero)) {
+  --sheet: #f3eee4;
+  --sheet-raised: #f9f5ec;
+  --sheet-warm: #eae2d6;
+  --sheet-ink: #211a17;
+  --sheet-muted: #4f453d;
+  --sheet-rule: #c9beb1;
+  --house-red: #b51f19;
+  --control-edge: #766a60;
+  --pad: max(clamp(20px, 4.5vw, 72px), calc((100vw - 1320px) / 2));
+  background: var(--sheet);
+  color-scheme: light;
+}
+
+body:not(:has(.home-hero)) > .tape { --red: var(--house-red); }
+body:not(:has(.home-hero)) > .bell {
+  padding-block: clamp(28px, 4vw, 58px) 24px;
+  background: var(--sheet-warm);
+  color: var(--sheet-ink);
+}
+body:not(:has(.home-hero)) > .bell > .label { display: none; }
+body:not(:has(.home-hero)) .bell__word { margin-bottom: 14px; font-size: clamp(22px, 3vw, 40px); color: var(--house-red); }
+body:not(:has(.home-hero)) .bell__row { padding-bottom: 24px; }
+body:not(:has(.home-hero)) .bell__lead { font-size: 16px; font-weight: 500; color: var(--sheet-muted); }
+body:not(:has(.home-hero)) .bell__row .btn { min-height: 44px; background: transparent; color: inherit; border-color: currentColor; }
+body:not(:has(.home-hero)) .bell__row .btn:hover { background: var(--sheet-ink); color: var(--sheet); }
+body:not(:has(.home-hero)) .bell__nav { gap: 0 24px; padding-block: 8px; }
+body:not(:has(.home-hero)) .bell__nav a { display: inline-flex; align-items: center; min-height: 40px; }
+body:not(:has(.home-hero)) .bell__foot { color: var(--sheet-muted); }
+
+body:not(:has(.home-hero)) > main {
+  --ink: var(--sheet);
+  --ink-2: var(--sheet-raised);
+  --ink-3: var(--sheet-warm);
+  --paper: var(--sheet-raised);
+  --paper-line: var(--sheet-rule);
+  --line: var(--sheet-rule);
+  --text: var(--sheet-ink);
+  --dim: var(--sheet-muted);
+  --red: var(--house-red);
+  --red-hi: var(--house-red);
+  min-width: 0;
+  color: var(--text);
+  accent-color: var(--red);
+}
+
+body:not(:has(.home-hero)) :is(main, .bell) :focus-visible { outline-color: var(--house-red); }
+body:has(.home-hero) > .bell :focus-visible { outline-color: #fff; }
+body > .nav .btn--red:hover { background: #b51f19; }
+
+/* Mastheads set the title against a short introduction instead of a full hero. */
+.phead {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  align-items: end;
+  gap: 24px clamp(24px, 5vw, 88px);
+  padding-block: clamp(36px, 5.5vw, 76px) clamp(24px, 3.5vw, 48px);
+}
+.phead__back { grid-column: 1 / -1; margin: 0; }
+.phead__title {
+  font: 820 clamp(38px, 5.4vw, 78px)/1 var(--display);
+  letter-spacing: -.04em;
+  text-transform: none;
+  max-width: 25ch;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.phead__context { color: var(--red); margin: 14px 0 0; overflow-wrap: anywhere; }
+.phead__lead { margin: 0; max-width: 48ch; font-size: clamp(16px, 1.4vw, 20px); line-height: 1.48; }
+.phead__actions { margin-top: 16px; }
+.phead__actions:first-child { margin-top: 0; }
+body:not(:has(.home-hero)) main :is(.body, .sec) { padding-block: clamp(24px, 4.25vw, 62px); }
+body:not(:has(.home-hero)) main .h2 { font: 800 clamp(29px, 3.5vw, 52px)/1.05 var(--display); letter-spacing: -.04em; text-transform: none; }
+body:not(:has(.home-hero)) main .empty { margin-block: 0; padding-block: 12px; }
+
+/* Same action typography as the homepage; retain mono for dates and scores. */
+body:not(:has(.home-hero)) :is(main, .bell) .btn {
+  max-width: 100%;
+  min-height: 48px;
+  padding: 10px 16px;
+  font: 650 14px/1.25 var(--display);
+  letter-spacing: normal;
+  text-transform: none;
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+body:not(:has(.home-hero)) main .btn--line { border-color: currentColor; }
+body:not(:has(.home-hero)) main .btn--line:hover,
+body:not(:has(.home-hero)) main .btn--red:hover:not(:disabled) { background: var(--text); color: var(--sheet); }
+body:not(:has(.home-hero)) main .btn:disabled { opacity: .72; }
+body:not(:has(.home-hero)) main .field :is(input[type="text"], input[type="email"], input[type="url"], textarea) { border-color: var(--control-edge); }
+body:not(:has(.home-hero)) main .field :is(input, textarea):focus { border-color: var(--red); }
+
+/* Reading surfaces stay on paper, with a centered measure and readable media. */
+.reading .prose { margin-inline: auto; }
+.reading .prose > :first-child { margin-top: 0; }
+.reading .prose > :last-child { margin-bottom: 0; }
+.reading .prose img { margin-block: 0 24px; }
+.reading .prose :is(figure, blockquote, pre) { margin-inline: 0; }
+.reading .prose pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.reading .prose a { text-decoration-color: var(--red); text-underline-offset: .2em; }
+.editorial-feed { max-width: 72ch; }
+.editorial-feed article { padding: 20px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.editorial-feed article:last-of-type { border-bottom: 1px solid var(--line); }
+.editorial-feed article :is(h2, h3) { margin: 0 0 8px; font: 750 clamp(23px, 2.4vw, 32px)/1.15 var(--display); letter-spacing: -.03em; }
+.editorial-feed article a { text-decoration-thickness: 1px; text-underline-offset: .18em; }
+.editorial-feed article a:hover { color: var(--red); }
+.editorial-feed article p { color: var(--dim); margin: 0; }
+.editorial-feed nav { margin-top: 20px; }
+
+/* Paper stock for small structured sections, without dashboard-style boxes. */
+body:not(:has(.home-hero)) main :is(.split > *, .person, .card, .steps li, .channel) { background: var(--paper); }
+body:not(:has(.home-hero)) main .split > * { padding: clamp(18px, 3vw, 38px); }
+body:not(:has(.home-hero)) main .notice { border: 1px solid var(--line); background: var(--paper); }
+body:not(:has(.home-hero)) main .channel { gap: 14px; padding: clamp(18px, 2.5vw, 32px); }
+body:not(:has(.home-hero)) main a.channel:hover { background: var(--ink-3); color: var(--red); }
+body:not(:has(.home-hero)) main .chip { min-height: 44px; }
+body:not(:has(.home-hero)) main .chip:not(.is-on) { border-color: var(--control-edge); }
+body:not(:has(.home-hero)) main .sec__head:has(> span:empty) { grid-template-columns: 1fr auto; align-items: center; margin-bottom: 18px; }
+body:not(:has(.home-hero)) main .sec__head:has(> span:empty) .label { grid-column: auto; }
+body:not(:has(.home-hero)) main .sec__head > span:empty { display: none; }
+body:not(:has(.home-hero)) main a.tr:hover :is(.dim, small, .pill, .go) { color: inherit; }
+
+body:not(:has(.home-hero)) main :is(.grid-photos, .person__img, .cover) img { filter: none; }
+body:not(:has(.home-hero)) main .cover { width: min(960px, 100% - 2 * var(--pad)); aspect-ratio: 3 / 2; margin: clamp(20px, 3vw, 40px) auto 0; border: 0; }
+body:not(:has(.home-hero)) main .cover::after { content: none; }
+.gallery-feature { max-width: 960px; margin: 0 auto clamp(24px, 4vw, 52px); }
+.gallery-feature a { display: block; }
+.gallery-feature img { width: 100%; height: auto; }
+.grid-photos a.wide { aspect-ratio: 3 / 2; }
+.gallery-feature figcaption { padding-block: 12px; border-bottom: 1px solid var(--line); color: var(--dim); font-size: 14px; }
+
+.guide-index { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.guide-index li { border-bottom: 1px solid var(--line); }
+.guide-index a {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 16px 26px;
+  padding: 24px 12px;
+  text-decoration: none;
+}
+.guide-index a:hover { background: var(--paper); }
+.guide-index :is(h3, p) { margin: 0; }
+.guide-index h3 { font: 750 clamp(24px, 2.7vw, 36px)/1.08 var(--display); letter-spacing: -.03em; }
+.guide-index p { margin-top: 6px; color: var(--dim); }
+.guide-index__time, .guide-index__action { color: var(--red); }
+.guide-index__action { font-size: 14px; font-weight: 650; }
+
+@media (max-width: 720px) {
+  .guide-index a { grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 18px 0; }
+  .phead { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .phead__title { max-width: 18ch; }
+  body:not(:has(.home-hero)) main .sec__head:has(> span:empty) { grid-template-columns: 1fr; gap: 12px; }
+}

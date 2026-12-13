@@ -1,0 +1,11 @@
+{
+ "page": null,
+ "url": "http://127.0.0.1:3000/",
+ "root": null,
+ "kind": "service",
+ "category": "university business society",
+ "primary": "Browse events",
+ "rounds": 3,
+ "start": "2026-12-08T00:52:55.833Z",
+ "by": "gate.mjs --start"
+}

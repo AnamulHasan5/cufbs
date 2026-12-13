@@ -1,0 +1,21 @@
+{
+  "moments": [
+    {
+      "id": "picture-develops",
+      "at": "2026-12-08T00:52:56.503Z",
+      "seed": "bc8ee799"
+    },
+    {
+      "id": "photo-chapters",
+      "at": "2026-12-08T00:52:56.503Z",
+      "seed": "bc8ee799"
+    }
+  ],
+  "palettes": [],
+  "types": [],
+  "dealt": [
+    "nunito",
+    "schibsted",
+    "newsreader"
+  ]
+}

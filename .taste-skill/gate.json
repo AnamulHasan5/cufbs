@@ -1,0 +1,1521 @@
+{
+ "start": "2026-12-08T00:52:55.833Z",
+ "round": 3,
+ "idle": 0,
+ "errors": 0,
+ "status": "open",
+ "history": [
+  {
+   "at": "2026-12-08T01:22:05.982Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 1,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-08T01:39:37.654Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 54,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-08T01:49:58.466Z",
+   "mode": "manual",
+   "status": "open",
+   "fails": 37,
+   "round": 3,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-08T01:52:08.235Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": null,
+  "url": "http://127.0.0.1:3000/",
+  "root": null,
+  "kind": "service",
+  "category": "university business society",
+  "primary": "Browse events",
+  "rounds": 3,
+  "start": "2026-12-08T00:52:55.833Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "roundKey": "4fcf24d8f4fe6cb8:da39a3ee",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "4fcf24d8f4fe6cb8",
+ "page": "http://127.0.0.1:3000/",
+ "found": {
+  "fails": [
+   {
+    "check": "nav",
+    "where": "header.nav > a.brand \"Business Society FBA · UNIVERSITY OF CHI\"",
+    "msg": "nav link wraps to a second line",
+    "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "nav"
+    ],
+    "wheres": [
+     "header.nav > a.brand \"Business Society FBA · UNIVERSITY OF CHI\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#listings \"The events board\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#listings \"The events board\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "main#main > section.home-zone.home-guides \"Competition prep guides\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "main#main > section.home-zone.home-guides \"Competition prep guides\""
+    ]
+   },
+   {
+    "check": "card-visual",
+    "where": "main#main > section.home-zone.home-guides > div.wrap.home-wrap > div.home-guides__list \"01 / 5 MIN Build a CV that gets you the \"",
+    "msg": "3 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+    "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "card-visual"
+    ],
+    "wheres": [
+     "main#main > section.home-zone.home-guides > div.wrap.home-wrap > div.home-guides__list \"01 / 5 MIN Build a CV that gets you the \""
+    ]
+   },
+   {
+    "check": "button-styles",
+    "where": "(one screen)",
+    "msg": "3 button styles on one screen: square, fill #b51f19, outline #b51f19 (\"Browse events ↗\"); square, outline #211a17 (\"Join FBS ↗\"); square, fill #e3241b (\"JOIN FBS\"); the odd one out: \"JOIN FBS\"",
+    "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "button-styles"
+    ],
+    "wheres": [
+     "(one screen)"
+    ]
+   },
+   {
+    "check": "button-styles",
+    "where": "(the page)",
+    "msg": "5 button styles on the page: square, fill #e3241b x1 (\"JOIN FBS\"); square, fill #b51f19, outline #b51f19 x3 (\"Browse events ↗\"); square, outline #211a17 x2 (\"Join FBS ↗\"); square, outline #f3eee4 x1 (\"See all events ↗\"); square, fill #0b0b0c x2 (\"HOW TO JOIN →\")",
+    "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "button-styles"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "same-action",
+    "where": "header.nav > div.nav__right > a.btn.btn--red \"JOIN FBS\"",
+    "msg": "\"JOIN FBS\" appears 2 times in different looks: square, fill #e3241b and square, outline #211a17",
+    "fix": "draw one action the same way everywhere (only the nav copy may be one size smaller)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "same-action"
+    ],
+    "wheres": [
+     "header.nav > div.nav__right > a.btn.btn--red \"JOIN FBS\""
+    ]
+   },
+   {
+    "check": "copy-fact",
+    "where": "h1#home-title \"FBA Business Society\"",
+    "msg": "the first screen holds no number, price, date, place, platform or genre",
+    "fix": "put one hard fact from the brief on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief or remove the claim",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-fact"
+    ],
+    "wheres": [
+     "h1#home-title \"FBA Business Society\""
+    ]
+   },
+   {
+    "check": "copy-headings",
+    "where": "h2#guides-h \"Competition prep guides\"",
+    "msg": "\"Competition prep guides\" names no product, part, place or section (2 headings like it; at most one brand line per page) (and 1 more like it: \"The people behind FBS\")",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headings"
+    ],
+    "wheres": [
+     "h2#guides-h \"Competition prep guides\""
+    ]
+   },
+   {
+    "check": "photo-upscale",
+    "where": "section#top > div.wrap.home-wrap > div.hero__media.home-hero__photo > img \"img: A finalist presenting at the Bizsph\"",
+    "msg": "image: 739x493 shown at 643x677, blown up 1.37x",
+    "fix": "use a source at least as wide as the picture is shown (twice that for sharp screens)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "photo-upscale"
+    ],
+    "wheres": [
+     "section#top > div.wrap.home-wrap > div.hero__media.home-hero__photo > img \"img: A finalist presenting at the Bizsph\""
+    ]
+   },
+   {
+    "check": "effect-kind",
+    "where": "main#main > section.home-zone.home-feature > div.wrap.home-wrap > div.home-feature__photo.mo-pd",
+    "msg": "1 [data-moment] mark that never runs: picture-develops on main#main > section.home-zone.home-feature > div.wrap.home-wrap > div.home-feature__photo.mo-pd (assets/moments/picture-develops/moment.js was never loaded); a moment is judged as one only when it runs",
+    "fix": "load assets/moments/moments.js (system.js does it for a page with [data-moment]) and keep the dealt id, or take the data-moment mark off the section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "effect-kind"
+    ],
+    "wheres": [
+     "main#main > section.home-zone.home-feature > div.wrap.home-wrap > div.home-feature__photo.mo-pd"
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "div.wrap.home-wrap > div.sec__head:nth-of-type(1) > div.filters > button.chip:nth-of-type(1) \"All\"",
+    "msg": "Tab stop 13, button \"All\": the focus lands on something you cannot see",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "div.wrap.home-wrap > div.sec__head:nth-of-type(1) > div.filters > button.chip:nth-of-type(1) \"All\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "div.wrap.home-wrap > div:nth-of-type(1) > div.home-actions > a.home-action.home-action--primary:nth-of-type(1) \"See the results\"",
+    "msg": "Tab stop 19, a \"See the results\": the focus lands on something you cannot see",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "div.wrap.home-wrap > div:nth-of-type(1) > div.home-actions > a.home-action.home-action--primary:nth-of-type(1) \"See the results\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "div.wrap.home-wrap > div:nth-of-type(1) > div.home-actions > a.home-action:nth-of-type(2) \"View the gallery\"",
+    "msg": "Tab stop 20, a \"View the gallery\": its focus change is faint: 2.7:1 against the ground, 3:1 needed",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "div.wrap.home-wrap > div:nth-of-type(1) > div.home-actions > a.home-action:nth-of-type(2) \"View the gallery\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "section.home-zone.home-guides:nth-of-type(4) > div.wrap.home-wrap > div.home-guides__list > a.home-guide:nth-of-type(1) \"01 / 5 min Build a CV that gets you the \"",
+    "msg": "Tab stop 21, a \"01 / 5 min Build a CV that gets you the interview \": the focus lands on something you cannot see",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "section.home-zone.home-guides:nth-of-type(4) > div.wrap.home-wrap > div.home-guides__list > a.home-guide:nth-of-type(1) \"01 / 5 min Build a CV that gets you the \""
+    ]
+   },
+   {
+    "check": "hero-screen",
+    "where": "section#top > div.wrap.home-wrap > div.hero__media.home-hero__photo",
+    "msg": "a strip docked in the hero is 677px tall: at most 96px on a desktop (SR-1)",
+    "fix": "keep the hero's content between the nav and 24px above the fold (and the action bar): shorten the picture or the text; a docked strip 96px at most",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-screen"
+    ],
+    "wheres": [
+     "section#top > div.wrap.home-wrap > div.hero__media.home-hero__photo"
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "footer#join \"06 — Closing bellCLOSINGBELLMembership o\"",
+    "msg": "the section is 802px tall (0.9 screens), 98px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "footer#join \"06 — Closing bellCLOSINGBELLMembership o\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#listings \"01 / CompetitionsThe events boardAllOpen\"",
+    "msg": "the section is 832px tall (0.9 screens), 68px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "section#listings \"01 / CompetitionsThe events boardAllOpen\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "main#main > section.home-zone.home-feature \"02 / Competition spotlightBizsphere 1.0S\"",
+    "msg": "the scene's section is 832px tall (0.9 screens), 68px short of one screen (900px): every section after the hero is one screen or two, 2px either way; a pinned scene is (hold + 1) screens tall, so write data-big-scene-opts='{\"hold\": 1}' (two screens) and keep --h on the section (and 2 more like it: \"03 / PreparationCompetit\", \"04 / FBS on campusThe pe\") (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "main#main > section.home-zone.home-feature \"02 / Competition spotlightBizsphere 1.0S\"",
+     "main#main > section.home-zone.home-campus \"04 / FBS on campusThe people behind FBSM\"",
+     "main#main > section.home-zone.home-guides \"03 / PreparationCompetition prep guides0\""
+    ]
+   },
+   {
+    "check": "section-air",
+    "where": "section#listings > div.wrap.home-wrap > div.table \"SymbolListingDateStatusDeadlineTrendActi\"",
+    "msg": "a top border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
+    "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-air"
+    ],
+    "wheres": [
+     "section#listings > div.wrap.home-wrap > div.table \"SymbolListingDateStatusDeadlineTrendActi\""
+    ]
+   },
+   {
+    "check": "section-air",
+    "where": "section#listings > div.wrap.home-wrap > div.table > div.tr.th \"SymbolListingDateStatusDeadlineTrendActi\"",
+    "msg": "a bottom border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
+    "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-air"
+    ],
+    "wheres": [
+     "section#listings > div.wrap.home-wrap > div.table > div.tr.th \"SymbolListingDateStatusDeadlineTrendActi\""
+    ]
+   },
+   {
+    "check": "section-air",
+    "where": "section#listings > div.wrap.home-wrap > div.table > a.tr \"BGFBizsphere Grand FinaleCompetition · F\"",
+    "msg": "a bottom border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (and 1 more like it: \"Membership opens each se\") (SR-3)",
+    "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-air"
+    ],
+    "wheres": [
+     "section#listings > div.wrap.home-wrap > div.table > a.tr \"BGFBizsphere Grand FinaleCompetition · F\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "footer#join \"06 — Closing bellCLOSINGBELLMembership o\"",
+    "msg": "the screen at scroll 3600px (stride 4) shows 272px of section 6 and the content of 2 sections, over 24px each beside section 5: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "footer#join \"06 — Closing bellCLOSINGBELLMembership o\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "main#main > section.home-zone.home-campus \"04 / FBS on campusThe people behind FBSM\"",
+    "msg": "the screen at scroll 2700px (stride 3) shows 204px of section 5 and the content of 2 sections, over 24px each beside section 4: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "main#main > section.home-zone.home-campus \"04 / FBS on campusThe people behind FBSM\"",
+     "main#main > section.home-zone.home-guides \"03 / PreparationCompetition prep guides0\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "a.skip \"Skip to content\"",
+    "msg": "a <a> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "a.skip \"Skip to content\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div.tape \"RCRT Recruitment 2026 ▼ CLOSEDBGF Bizsph\"",
+    "msg": "a <div> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div.tape \"RCRT Recruitment 2026 ▼ CLOSEDBGF Bizsph\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "footer#join \"06 — Closing bellCLOSINGBELLMembership o\"",
+    "msg": "a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (and 1 more like it: \"06 — Closing bellCLOSING\") (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "footer#join \"06 — Closing bellCLOSINGBELLMembership o\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div.home-listings__foot > aside.hero__next.pane > div.next__head > span.sym \"FBS\"",
+    "msg": "2 text blocks start on a left line at x 77, 12px from the container's left: text starts on the container's left, or on one split line (x 621, 732, 843) (also \"Symbol\") (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div.home-listings__foot > aside.hero__next.pane > div.next__head > span.sym \"FBS\""
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "section#listings > div.wrap.home-wrap > div.table > div.tr.th \"SymbolListingDateStatusDeadlineTrendActi\"",
+    "msg": "a row of 6 items: its first item starts at 77px, the container's left line at 65px; its last item ends at 1272px, the container's right line at 1375px (2px either way) (SR-7)",
+    "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "section#listings > div.wrap.home-wrap > div.table > div.tr.th \"SymbolListingDateStatusDeadlineTrendActi\""
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "div.tape \"RCRT Recruitment 2026 ▼ CLOSEDBGF Bizsph\"",
+    "msg": "a clipped carousel: its window runs 0-1440px, not on the container at 65-1375px; 1 item cut at rest (SR-7)",
+    "fix": "show every item inside the container, or stack them: no sideways scroller, no half-cut carousel",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "div.tape \"RCRT Recruitment 2026 ▼ CLOSEDBGF Bizsph\""
+    ]
+   },
+   {
+    "check": "cut-text",
+    "where": "div.tape > div.tape__track > span.tk:nth-of-type(1) \"RCRT RECRUITMENT 2026 ▼ CLOSED\"",
+    "msg": "cut 65px at the left by the overflow of div.tape",
+    "fix": "give the text room: no overflow clipping a line, no line past its box",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "cut-text"
+    ],
+    "wheres": [
+     "div.tape > div.tape__track > span.tk:nth-of-type(1) \"RCRT RECRUITMENT 2026 ▼ CLOSED\""
+    ]
+   },
+   {
+    "check": "cut-text",
+    "where": "div.tape > div.tape__track > span.tk:nth-of-type(2) \"BGF BIZSPHERE GRAND FINALE ▼ CONCLUDED\"",
+    "msg": "cut 25px by the right edge of the screen",
+    "fix": "give the text room: no overflow clipping a line, no line past its box",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "cut-text"
+    ],
+    "wheres": [
+     "div.tape > div.tape__track > span.tk:nth-of-type(2) \"BGF BIZSPHERE GRAND FINALE ▼ CONCLUDED\""
+    ]
+   },
+   {
+    "check": "off-viewport",
+    "where": "(the page)",
+    "msg": "the page is 1155px wide on a 1152px screen and scrolls sideways",
+    "fix": "keep it inside the screen at this width: let it shrink, wrap or stack",
+    "widths": [
+     1152
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-viewport"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "off-viewport",
+    "where": "a.skip \"Skip to content\"",
+    "msg": "at 320px wide it runs 999px past the screen's left edge (cut there: the page clips what runs past it)",
+    "fix": "keep it inside the screen at this width: let it shrink, wrap or stack",
+    "widths": [
+     320
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-viewport"
+    ],
+    "wheres": [
+     "a.skip \"Skip to content\""
+    ]
+   },
+   {
+    "check": "screen-short",
+    "where": "#top section.home-hero \"University of Chittagong / Bangl\"",
+    "msg": "798px tall; one screen under the nav is 832px",
+    "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-short"
+    ],
+    "wheres": [
+     "#top section.home-hero \"University of Chittagong / Bangl\""
+    ]
+   },
+   {
+    "check": "sparse",
+    "where": "#listings section.home-zone.home-listings \"01 / CompetitionsThe events boar\"",
+    "msg": "its content fills 50% of its screen; merge it or give it its visual (0.55 is the aim)",
+    "fix": "fill the section or make it a screen shorter",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "sparse"
+    ],
+    "wheres": [
+     "#listings section.home-zone.home-listings \"01 / CompetitionsThe events boar\""
+    ]
+   },
+   {
+    "check": "hero-fold",
+    "where": "#top section.home-hero \"University of Chittagong / Bangl\"",
+    "msg": "starts at y 102, not under the nav",
+    "fix": "the hero fills the first screen alone, its button inside it",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "hero-fold"
+    ],
+    "wheres": [
+     "#top section.home-hero \"University of Chittagong / Bangl\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "flush",
+    "where": "footer#join > h2.bell__word > span:nth-of-type(1) \"CLOSING\"",
+    "msg": "its first line sits 31px under the top edge of footer#join, where the ground changes",
+    "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "main#main > section.home-zone.home-feature > div.wrap.home-wrap > div.home-feature__photo.mo-pd",
+    "msg": "starts an animation (1.6 s) the moment it is scrolled into view (an IntersectionObserver) on img (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "button-styles",
+    "where": "div.wrap.home-wrap > div.sec__head > div.filters > button.chip:nth-of-type(1) \"ALL\"",
+    "msg": "the selected tab \"ALL\" is drawn as a filled square in #f3eee4, a fill none of the page's buttons use (#e3241b, #b51f19, #0b0b0c): it reads as one more button style",
+    "fix": "draw the selected tab as a line under its word, or in the primary button's fill",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-headings",
+    "where": "div.wrap.home-wrap > div.home-guides__list > a.home-guide:nth-of-type(1) > h3 \"Build a CV that gets you the interview\"",
+    "msg": "the card title \"Build a CV that gets you the interview\" names no product, part, place or section (2 card titles like it) (and 1 more like it: \"Walk into the interview \")",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "div.wrap.home-wrap > div.hero-text.home-hero__copy > div.home-actions > a.home-action.home-action--primary \"Browse events ↗\"",
+    "msg": "\"Browse events ↗\" does not start with a verb (book, buy, try, start, get, see...) (and 2 more like it: \"HOW TO JOIN →\", \"FOLLOW ON FACEBOOK\")",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "header.nav > div.nav__right > a.btn.btn--red \"JOIN FBS\"",
+    "msg": "4 labels for one target /join: \"JOIN FBS\", \"Join FBS ↗\", \"Check recruitment ↗\", \"HOW TO JOIN →\"",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "(the page)",
+    "msg": "the main action \"Browse events\" does not read word for word the same in the closing section",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#top / section#listings",
+    "msg": "173px between these sections, -51% against the median 351px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "stranded-action",
+    "where": "section#listings > div.wrap.home-wrap > div.home-listings__foot > a.home-action \"See all events ↗\"",
+    "msg": "stands 846px across from the nearest text of its block (\"No open registrations listed\")",
+    "fix": "put the button under or beside the text it belongs to",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-repeat",
+    "where": "section.home-zone.home-feature > div.wrap.home-wrap > div.home-feature__photo.mo-pd > img \"image\"",
+    "msg": "the photograph image is shown 3 times on the page: a picture the visitor has already seen",
+    "fix": "show each photograph once: a different picture of what this section names, or none",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "grounds",
+    "where": "section#listings \"01 / COMPETITIONS The events board ALL O\"",
+    "msg": "5 flat grounds across the page (#f3eee4 section x2, #171311 section, #eae2d6 section, #e3d9cb section, #b51f19 footer): three at most (the base, a surface, an inverse)",
+    "fix": "three flat grounds at most (the base, one surface, one inverse): lay the other bands on one of them",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "empty-area",
+    "where": "section#listings \"The events board\"",
+    "msg": "39% of the section is empty: 176px under its last (a.home-action), 11% beside content that covers under half the container, in its 616px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "action-repeat",
+    "where": "header.nav > div.nav__right > a.btn.btn--red:nth-of-type(2) \"join fbs\"",
+    "msg": "\"join fbs\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
+    "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "section#listings \"01 / CompetitionsThe events boardAllOpen\"",
+    "msg": "the content fills 49.8% of the section's height (414 of 832px): 55% or more (40% WARN) (SR-3)",
+    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "a.skip \"Skip to content\"",
+    "msg": "a 130x41px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "header.nav > a.brand \"Business Society\"",
+    "msg": "a 190x18px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "header.nav > div.nav__right > a.nav__account \"SIGN IN\"",
+    "msg": "a 65x32px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "footer#join > nav.bell__nav.mono > a:nth-of-type(1) \"EVENTS\"",
+    "msg": "a 46x19px tap target (and 6 more like it on this screen): under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "footer#join > div.bell__foot.mono > a \"FBS.CU.OFFICIAL@GMAIL.COM\"",
+    "msg": "a 192x19px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#listings / main#main > section.home-zone.home-feature",
+    "msg": "295px between these sections, +59% against the median 185px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#main > section.home-zone.home-feature / main#main > section.home-zone.home-guides",
+    "msg": "288px between these sections, +56% against the median 185px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#main > section.home-zone.home-guides / main#main > section.home-zone.home-campus",
+    "msg": "121px between these sections, -35% against the median 185px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-family",
+    "where": "header.nav",
+    "msg": "the nav's links and actions use 2 type families (mono, archivo)",
+    "fix": "keep one nav on every screen: the same bar, fill, links and type",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 182,
+   "layout": 19
+  }
+ },
+ "open": [
+  {
+   "check": "nav",
+   "where": "header.nav > a.brand \"Business Society FBA · UNIVERSITY OF CHI\"",
+   "msg": "nav link wraps to a second line",
+   "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "nav"
+   ],
+   "wheres": [
+    "header.nav > a.brand \"Business Society FBA · UNIVERSITY OF CHI\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#listings \"The events board\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#listings \"The events board\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "main#main > section.home-zone.home-guides \"Competition prep guides\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "main#main > section.home-zone.home-guides \"Competition prep guides\""
+   ]
+  },
+  {
+   "check": "card-visual",
+   "where": "main#main > section.home-zone.home-guides > div.wrap.home-wrap > div.home-guides__list \"01 / 5 MIN Build a CV that gets you the \"",
+   "msg": "3 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+   "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "card-visual"
+   ],
+   "wheres": [
+    "main#main > section.home-zone.home-guides > div.wrap.home-wrap > div.home-guides__list \"01 / 5 MIN Build a CV that gets you the \""
+   ]
+  },
+  {
+   "check": "button-styles",
+   "where": "(one screen)",
+   "msg": "3 button styles on one screen: square, fill #b51f19, outline #b51f19 (\"Browse events ↗\"); square, outline #211a17 (\"Join FBS ↗\"); square, fill #e3241b (\"JOIN FBS\"); the odd one out: \"JOIN FBS\"",
+   "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "button-styles"
+   ],
+   "wheres": [
+    "(one screen)"
+   ]
+  },
+  {
+   "check": "button-styles",
+   "where": "(the page)",
+   "msg": "5 button styles on the page: square, fill #e3241b x1 (\"JOIN FBS\"); square, fill #b51f19, outline #b51f19 x3 (\"Browse events ↗\"); square, outline #211a17 x2 (\"Join FBS ↗\"); square, outline #f3eee4 x1 (\"See all events ↗\"); square, fill #0b0b0c x2 (\"HOW TO JOIN →\")",
+   "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "button-styles"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "same-action",
+   "where": "header.nav > div.nav__right > a.btn.btn--red \"JOIN FBS\"",
+   "msg": "\"JOIN FBS\" appears 2 times in different looks: square, fill #e3241b and square, outline #211a17",
+   "fix": "draw one action the same way everywhere (only the nav copy may be one size smaller)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "same-action"
+   ],
+   "wheres": [
+    "header.nav > div.nav__right > a.btn.btn--red \"JOIN FBS\""
+   ]
+  },
+  {
+   "check": "copy-fact",
+   "where": "h1#home-title \"FBA Business Society\"",
+   "msg": "the first screen holds no number, price, date, place, platform or genre",
+   "fix": "put one hard fact from the brief on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief or remove the claim",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-fact"
+   ],
+   "wheres": [
+    "h1#home-title \"FBA Business Society\""
+   ]
+  },
+  {
+   "check": "copy-headings",
+   "where": "h2#guides-h \"Competition prep guides\"",
+   "msg": "\"Competition prep guides\" names no product, part, place or section (2 headings like it; at most one brand line per page) (and 1 more like it: \"The people behind FBS\")",
+   "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headings"
+   ],
+   "wheres": [
+    "h2#guides-h \"Competition prep guides\""
+   ]
+  },
+  {
+   "check": "photo-upscale",
+   "where": "section#top > div.wrap.home-wrap > div.hero__media.home-hero__photo > img \"img: A finalist presenting at the Bizsph\"",
+   "msg": "image: 739x493 shown at 643x677, blown up 1.37x",
+   "fix": "use a source at least as wide as the picture is shown (twice that for sharp screens)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "photo-upscale"
+   ],
+   "wheres": [
+    "section#top > div.wrap.home-wrap > div.hero__media.home-hero__photo > img \"img: A finalist presenting at the Bizsph\""
+   ]
+  },
+  {
+   "check": "effect-kind",
+   "where": "main#main > section.home-zone.home-feature > div.wrap.home-wrap > div.home-feature__photo.mo-pd",
+   "msg": "1 [data-moment] mark that never runs: picture-develops on main#main > section.home-zone.home-feature > div.wrap.home-wrap > div.home-feature__photo.mo-pd (assets/moments/picture-develops/moment.js was never loaded); a moment is judged as one only when it runs",
+   "fix": "load assets/moments/moments.js (system.js does it for a page with [data-moment]) and keep the dealt id, or take the data-moment mark off the section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "effect-kind"
+   ],
+   "wheres": [
+    "main#main > section.home-zone.home-feature > div.wrap.home-wrap > div.home-feature__photo.mo-pd"
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "div.wrap.home-wrap > div.sec__head:nth-of-type(1) > div.filters > button.chip:nth-of-type(1) \"All\"",
+   "msg": "Tab stop 13, button \"All\": the focus lands on something you cannot see",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "div.wrap.home-wrap > div.sec__head:nth-of-type(1) > div.filters > button.chip:nth-of-type(1) \"All\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "div.wrap.home-wrap > div:nth-of-type(1) > div.home-actions > a.home-action.home-action--primary:nth-of-type(1) \"See the results\"",
+   "msg": "Tab stop 19, a \"See the results\": the focus lands on something you cannot see",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "div.wrap.home-wrap > div:nth-of-type(1) > div.home-actions > a.home-action.home-action--primary:nth-of-type(1) \"See the results\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "div.wrap.home-wrap > div:nth-of-type(1) > div.home-actions > a.home-action:nth-of-type(2) \"View the gallery\"",
+   "msg": "Tab stop 20, a \"View the gallery\": its focus change is faint: 2.7:1 against the ground, 3:1 needed",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "div.wrap.home-wrap > div:nth-of-type(1) > div.home-actions > a.home-action:nth-of-type(2) \"View the gallery\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "section.home-zone.home-guides:nth-of-type(4) > div.wrap.home-wrap > div.home-guides__list > a.home-guide:nth-of-type(1) \"01 / 5 min Build a CV that gets you the \"",
+   "msg": "Tab stop 21, a \"01 / 5 min Build a CV that gets you the interview \": the focus lands on something you cannot see",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "section.home-zone.home-guides:nth-of-type(4) > div.wrap.home-wrap > div.home-guides__list > a.home-guide:nth-of-type(1) \"01 / 5 min Build a CV that gets you the \""
+   ]
+  },
+  {
+   "check": "hero-screen",
+   "where": "section#top > div.wrap.home-wrap > div.hero__media.home-hero__photo",
+   "msg": "a strip docked in the hero is 677px tall: at most 96px on a desktop (SR-1)",
+   "fix": "keep the hero's content between the nav and 24px above the fold (and the action bar): shorten the picture or the text; a docked strip 96px at most",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-screen"
+   ],
+   "wheres": [
+    "section#top > div.wrap.home-wrap > div.hero__media.home-hero__photo"
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "footer#join \"06 — Closing bellCLOSINGBELLMembership o\"",
+   "msg": "the section is 802px tall (0.9 screens), 98px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "footer#join \"06 — Closing bellCLOSINGBELLMembership o\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#listings \"01 / CompetitionsThe events boardAllOpen\"",
+   "msg": "the section is 832px tall (0.9 screens), 68px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "section#listings \"01 / CompetitionsThe events boardAllOpen\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "main#main > section.home-zone.home-feature \"02 / Competition spotlightBizsphere 1.0S\"",
+   "msg": "the scene's section is 832px tall (0.9 screens), 68px short of one screen (900px): every section after the hero is one screen or two, 2px either way; a pinned scene is (hold + 1) screens tall, so write data-big-scene-opts='{\"hold\": 1}' (two screens) and keep --h on the section (and 2 more like it: \"03 / PreparationCompetit\", \"04 / FBS on campusThe pe\") (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "main#main > section.home-zone.home-feature \"02 / Competition spotlightBizsphere 1.0S\"",
+    "main#main > section.home-zone.home-campus \"04 / FBS on campusThe people behind FBSM\"",
+    "main#main > section.home-zone.home-guides \"03 / PreparationCompetition prep guides0\""
+   ]
+  },
+  {
+   "check": "section-air",
+   "where": "section#listings > div.wrap.home-wrap > div.table \"SymbolListingDateStatusDeadlineTrendActi\"",
+   "msg": "a top border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
+   "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-air"
+   ],
+   "wheres": [
+    "section#listings > div.wrap.home-wrap > div.table \"SymbolListingDateStatusDeadlineTrendActi\""
+   ]
+  },
+  {
+   "check": "section-air",
+   "where": "section#listings > div.wrap.home-wrap > div.table > div.tr.th \"SymbolListingDateStatusDeadlineTrendActi\"",
+   "msg": "a bottom border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
+   "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-air"
+   ],
+   "wheres": [
+    "section#listings > div.wrap.home-wrap > div.table > div.tr.th \"SymbolListingDateStatusDeadlineTrendActi\""
+   ]
+  },
+  {
+   "check": "section-air",
+   "where": "section#listings > div.wrap.home-wrap > div.table > a.tr \"BGFBizsphere Grand FinaleCompetition · F\"",
+   "msg": "a bottom border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (and 1 more like it: \"Membership opens each se\") (SR-3)",
+   "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-air"
+   ],
+   "wheres": [
+    "section#listings > div.wrap.home-wrap > div.table > a.tr \"BGFBizsphere Grand FinaleCompetition · F\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "footer#join \"06 — Closing bellCLOSINGBELLMembership o\"",
+   "msg": "the screen at scroll 3600px (stride 4) shows 272px of section 6 and the content of 2 sections, over 24px each beside section 5: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "footer#join \"06 — Closing bellCLOSINGBELLMembership o\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "main#main > section.home-zone.home-campus \"04 / FBS on campusThe people behind FBSM\"",
+   "msg": "the screen at scroll 2700px (stride 3) shows 204px of section 5 and the content of 2 sections, over 24px each beside section 4: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "main#main > section.home-zone.home-campus \"04 / FBS on campusThe people behind FBSM\"",
+    "main#main > section.home-zone.home-guides \"03 / PreparationCompetition prep guides0\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "a.skip \"Skip to content\"",
+   "msg": "a <a> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "a.skip \"Skip to content\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div.tape \"RCRT Recruitment 2026 ▼ CLOSEDBGF Bizsph\"",
+   "msg": "a <div> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div.tape \"RCRT Recruitment 2026 ▼ CLOSEDBGF Bizsph\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "footer#join \"06 — Closing bellCLOSINGBELLMembership o\"",
+   "msg": "a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (and 1 more like it: \"06 — Closing bellCLOSING\") (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "footer#join \"06 — Closing bellCLOSINGBELLMembership o\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div.home-listings__foot > aside.hero__next.pane > div.next__head > span.sym \"FBS\"",
+   "msg": "2 text blocks start on a left line at x 77, 12px from the container's left: text starts on the container's left, or on one split line (x 621, 732, 843) (also \"Symbol\") (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div.home-listings__foot > aside.hero__next.pane > div.next__head > span.sym \"FBS\""
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "section#listings > div.wrap.home-wrap > div.table > div.tr.th \"SymbolListingDateStatusDeadlineTrendActi\"",
+   "msg": "a row of 6 items: its first item starts at 77px, the container's left line at 65px; its last item ends at 1272px, the container's right line at 1375px (2px either way) (SR-7)",
+   "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "section#listings > div.wrap.home-wrap > div.table > div.tr.th \"SymbolListingDateStatusDeadlineTrendActi\""
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "div.tape \"RCRT Recruitment 2026 ▼ CLOSEDBGF Bizsph\"",
+   "msg": "a clipped carousel: its window runs 0-1440px, not on the container at 65-1375px; 1 item cut at rest (SR-7)",
+   "fix": "show every item inside the container, or stack them: no sideways scroller, no half-cut carousel",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "div.tape \"RCRT Recruitment 2026 ▼ CLOSEDBGF Bizsph\""
+   ]
+  },
+  {
+   "check": "cut-text",
+   "where": "div.tape > div.tape__track > span.tk:nth-of-type(1) \"RCRT RECRUITMENT 2026 ▼ CLOSED\"",
+   "msg": "cut 65px at the left by the overflow of div.tape",
+   "fix": "give the text room: no overflow clipping a line, no line past its box",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "cut-text"
+   ],
+   "wheres": [
+    "div.tape > div.tape__track > span.tk:nth-of-type(1) \"RCRT RECRUITMENT 2026 ▼ CLOSED\""
+   ]
+  },
+  {
+   "check": "cut-text",
+   "where": "div.tape > div.tape__track > span.tk:nth-of-type(2) \"BGF BIZSPHERE GRAND FINALE ▼ CONCLUDED\"",
+   "msg": "cut 25px by the right edge of the screen",
+   "fix": "give the text room: no overflow clipping a line, no line past its box",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "cut-text"
+   ],
+   "wheres": [
+    "div.tape > div.tape__track > span.tk:nth-of-type(2) \"BGF BIZSPHERE GRAND FINALE ▼ CONCLUDED\""
+   ]
+  },
+  {
+   "check": "off-viewport",
+   "where": "(the page)",
+   "msg": "the page is 1155px wide on a 1152px screen and scrolls sideways",
+   "fix": "keep it inside the screen at this width: let it shrink, wrap or stack",
+   "widths": [
+    1152
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-viewport"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "off-viewport",
+   "where": "a.skip \"Skip to content\"",
+   "msg": "at 320px wide it runs 999px past the screen's left edge (cut there: the page clips what runs past it)",
+   "fix": "keep it inside the screen at this width: let it shrink, wrap or stack",
+   "widths": [
+    320
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-viewport"
+   ],
+   "wheres": [
+    "a.skip \"Skip to content\""
+   ]
+  },
+  {
+   "check": "screen-short",
+   "where": "#top section.home-hero \"University of Chittagong / Bangl\"",
+   "msg": "798px tall; one screen under the nav is 832px",
+   "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-short"
+   ],
+   "wheres": [
+    "#top section.home-hero \"University of Chittagong / Bangl\""
+   ]
+  },
+  {
+   "check": "sparse",
+   "where": "#listings section.home-zone.home-listings \"01 / CompetitionsThe events boar\"",
+   "msg": "its content fills 50% of its screen; merge it or give it its visual (0.55 is the aim)",
+   "fix": "fill the section or make it a screen shorter",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "sparse"
+   ],
+   "wheres": [
+    "#listings section.home-zone.home-listings \"01 / CompetitionsThe events boar\""
+   ]
+  },
+  {
+   "check": "hero-fold",
+   "where": "#top section.home-hero \"University of Chittagong / Bangl\"",
+   "msg": "starts at y 102, not under the nav",
+   "fix": "the hero fills the first screen alone, its button inside it",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "hero-fold"
+   ],
+   "wheres": [
+    "#top section.home-hero \"University of Chittagong / Bangl\""
+   ]
+  }
+ ],
+ "waived": [],
+ "warnCount": 23,
+ "at": "2026-12-08T01:49:58.472Z",
+ "openTold": true
+}
