@@ -11,16 +11,15 @@ const fmt = new Intl.DateTimeFormat("en-GB", {
   hour12: false,
 });
 
-/** Live Dhaka time. The club's "market" is open 09:00–21:00. */
+/** Live club time in Dhaka, so countdowns and dates have a visible anchor. */
 export function MarketClock() {
   const now = useNow();
   const time = now === null ? "--:--:--" : fmt.format(now);
-  const hour = Number(time.slice(0, 2));
-  const open = now !== null && hour >= 9 && hour < 21;
   return (
-    <span className="clock">
+    <span className="clock" title="Club time, Asia/Dhaka">
       <span className="dot" aria-hidden="true" />
-      <span>{open ? "Market open" : "After hours"}</span> <b suppressHydrationWarning>{time}</b> DHK
+      <b suppressHydrationWarning>{time}</b>
+      <span>Dhaka</span>
     </span>
   );
 }

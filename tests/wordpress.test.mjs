@@ -80,7 +80,7 @@ test("feed pagination uses WordPress totals and rejects invalid or out-of-range 
 });
 
 test("detail fetch uses stable IDs, separates namespaces and validates featured media", async () => {
-  const feature = { source_url: "https://media.example.invalid/photo.jpg", alt_text: "Speaker" };
+  const feature = { source_url: "https://media.example.invalid/photo.jpg", alt_text: "Speaker", media_details: { width: 1200, height: 800 } };
   const options = { base, imageOrigins: "https://media.example.invalid" };
   for (const [kind, endpoint] of [["blog", "posts"], ["events", "events"], ["seminars", "seminars"]]) {
     const result = await getEditorialDetail(kind, "42", { ...options, request: async (url) => {
@@ -89,7 +89,7 @@ test("detail fetch uses stable IDs, separates namespaces and validates featured 
       return Response.json({ ...post, cufbs_starts_at: "2027-01-25T09:30:00+06:00", _embedded: { "wp:featuredmedia": [feature] } });
     } });
     assert.equal(result.status, "ready");
-    assert.deepEqual(result.featured, { src: feature.source_url, alt: feature.alt_text });
+    assert.deepEqual(result.featured, { src: feature.source_url, alt: feature.alt_text, width: 1200, height: 800 });
     assert.ok(result.html.includes("First"));
     assert.equal(result.startsAt, kind === "blog" ? null : "2027-01-25T09:30:00+06:00");
   }

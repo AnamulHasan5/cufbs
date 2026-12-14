@@ -1,9 +1,12 @@
-/* Breakpoints: 1280px (navigation), 1100px (tablet), 720px (phone) */
+/* Breakpoints: 1440px (navigation), 1100px (tablet), 720px (phone) */
 /* ---------- responsive ---------- */
-@media (max-width: 1280px) {
+@media (max-width: 1440px) {
   .nav__links { display: none; }
   .menu { display: block; }
   .nav__right { margin-left: auto; }
+}
+@media (min-width: 721px) and (max-width: 760px) {
+  .clock { display: none; }
 }
 @media (max-width: 1100px) {
   .hero__copy { grid-column: 1 / -1; grid-row: auto; }

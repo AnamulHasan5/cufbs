@@ -105,6 +105,14 @@ a.channel:hover { background: var(--text); color: var(--ink); }
   .steps li { min-height: 0; }
   .cover { aspect-ratio: 4 / 3; }
   .lb .hide-sm { display: none; }
+  /* Keep results as a real table while giving team names more room. */
+  [aria-labelledby="bizsphere-results-h"] .lb { table-layout: fixed; }
+  [aria-labelledby="bizsphere-results-h"] .lb :is(th, td) { padding: 12px 4px; line-height: 1.3; }
+  [aria-labelledby="bizsphere-results-h"] .lb th:first-child { width: 32%; }
+  [aria-labelledby="bizsphere-results-h"] .lb th:last-child { width: 29%; }
+  [aria-labelledby="bizsphere-results-h"] .lb tbody td:first-child { font-size: 13px; }
+  [aria-labelledby="bizsphere-results-h"] .lb tbody th { font-size: 11px; letter-spacing: .02em; overflow-wrap: anywhere; }
+  [aria-labelledby="bizsphere-results-h"] .lb tbody .num { font-size: 10px; white-space: nowrap; }
   .facts div { grid-template-columns: 1fr; gap: 4px; }
   .grid-photos { gap: 4px; }
 }

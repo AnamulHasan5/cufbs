@@ -1,9 +1,10 @@
 import Link from "next/link";
 import { Suspense } from "react";
 import { FbsMark } from "@/components/brand/FbsMark";
-import { NAV } from "@/lib/site";
+import { MarketClock } from "@/components/live/MarketClock";
 import { AccountLink, SignInLink } from "./AccountLink";
 import { MobileMenu } from "./MobileMenu";
+import { NavLinks } from "./NavLinks";
 
 export function SiteNav() {
   return (
@@ -14,14 +15,9 @@ export function SiteNav() {
           Business Society<small>FBA · University of Chittagong</small>
         </span>
       </Link>
-      <nav className="nav__links" aria-label="Main">
-        {NAV.map((l) => (
-          <Link key={l.href} href={l.href}>
-            {l.label}
-          </Link>
-        ))}
-      </nav>
+      <NavLinks />
       <div className="nav__right">
+        <MarketClock />
         <Suspense fallback={<SignInLink />}>
           <AccountLink />
         </Suspense>

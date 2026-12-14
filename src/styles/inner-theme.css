@@ -1,15 +1,15 @@
 /* Keep the homepage composition intact. Inner pages use its paper as the canvas,
    with warmer panels, house-red accents and a quieter footer. */
 body:not(:has(.home-hero)) {
-  --sheet: #f3eee4;
-  --sheet-raised: #f9f5ec;
-  --sheet-warm: #eae2d6;
-  --sheet-ink: #211a17;
-  --sheet-muted: #4f453d;
-  --sheet-rule: #c9beb1;
-  --house-red: #b51f19;
+  --sheet: var(--paper);
+  --sheet-raised: #faf7f0;
+  --sheet-warm: var(--paper-2);
+  --sheet-ink: var(--paper-ink);
+  --sheet-muted: var(--paper-muted);
+  --sheet-rule: var(--paper-line);
+  --house-red: var(--red);
   --control-edge: #766a60;
-  --pad: max(clamp(20px, 4.5vw, 72px), calc((100vw - 1320px) / 2));
+  --pad: max(clamp(18px, 4.4vw, 64px), calc((100vw - 1360px) / 2));
   background: var(--sheet);
   color-scheme: light;
 }
@@ -27,7 +27,7 @@ body:not(:has(.home-hero)) .bell__lead { font-size: 16px; font-weight: 500; colo
 body:not(:has(.home-hero)) .bell__row .btn { min-height: 44px; background: transparent; color: inherit; border-color: currentColor; }
 body:not(:has(.home-hero)) .bell__row .btn:hover { background: var(--sheet-ink); color: var(--sheet); }
 body:not(:has(.home-hero)) .bell__nav { gap: 0 24px; padding-block: 8px; }
-body:not(:has(.home-hero)) .bell__nav a { display: inline-flex; align-items: center; min-height: 40px; }
+body:not(:has(.home-hero)) .bell__nav a { display: inline-flex; align-items: center; min-height: 40px; color: inherit; }
 body:not(:has(.home-hero)) .bell__foot { color: var(--sheet-muted); }
 
 body:not(:has(.home-hero)) > main {
@@ -59,6 +59,7 @@ body > .nav .btn--red:hover { background: #b51f19; }
   padding-block: clamp(36px, 5.5vw, 76px) clamp(24px, 3.5vw, 48px);
 }
 .phead__back { grid-column: 1 / -1; margin: 0; }
+.phead > * { min-width: 0; }
 .phead__title {
   font: 820 clamp(38px, 5.4vw, 78px)/1 var(--display);
   letter-spacing: -.04em;
@@ -114,7 +115,15 @@ body:not(:has(.home-hero)) main .field :is(input, textarea):focus { border-color
 /* Paper stock for small structured sections, without dashboard-style boxes. */
 body:not(:has(.home-hero)) main :is(.split > *, .person, .card, .steps li, .channel) { background: var(--paper); }
 body:not(:has(.home-hero)) main .split > * { padding: clamp(18px, 3vw, 38px); }
-body:not(:has(.home-hero)) main .notice { border: 1px solid var(--line); background: var(--paper); }
+/* Recruitment details set the panel height; balance the shorter status column. */
+body:not(:has(.home-hero)) main:has(> [aria-label="Recruitment status"]) > .phead { padding-block: clamp(32px, 4vw, 56px) clamp(24px, 2.5vw, 36px); }
+body:not(:has(.home-hero)) main > [aria-label="Recruitment status"] { padding-block: clamp(24px, 3vw, 42px); }
+@media (min-width: 1101px) {
+  body:not(:has(.home-hero)) main > [aria-label="Recruitment status"] .split { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); }
+  body:not(:has(.home-hero)) main > [aria-label="Recruitment status"] .split > div { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+}
+body:not(:has(.home-hero)) main .notice { border-color: var(--line); border-left-color: var(--red); background: var(--paper); }
+body:not(:has(.home-hero)) main .notice--ok { border-left-color: var(--text); }
 body:not(:has(.home-hero)) main .channel { gap: 14px; padding: clamp(18px, 2.5vw, 32px); }
 body:not(:has(.home-hero)) main a.channel:hover { background: var(--ink-3); color: var(--red); }
 body:not(:has(.home-hero)) main .chip { min-height: 44px; }

@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 
-const TARGETS = ".sec__head, .table, .reports .report, .book";
+const TARGETS = "[data-reveal], .zone-head, .guide-row, .strip__item";
 
 /**
  * Fades blocks in as they scroll up. Only blocks below the first screen are

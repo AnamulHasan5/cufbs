@@ -22,9 +22,10 @@ export function buildTape(
   settings: SiteSettings,
   events: readonly ClubEvent[],
   board: readonly LeaderboardRow[],
+  teammatesConfigured: boolean,
 ): TapeItem[] {
   const recruitment: TapeItem = { symbol: "RCRT", name: settings.recruitment.title, ...RECRUITMENT_MOVE[settings.recruitment.status] };
-  const teammates: TapeItem = { symbol: "TMMT", name: "Teammate board", move: "MEMBERS ONLY", up: false };
+  const teammates: TapeItem = { symbol: "TMMT", name: "Teammate board", move: teammatesConfigured ? "MEMBERS ONLY" : "NOT OPEN YET", up: false };
   const leader = board[0];
   const lead: TapeItem[] = leader
     ? [{ symbol: "LEAD", name: leader.holder, move: `${leader.points.toLocaleString("en")} PTS`, up: true }]

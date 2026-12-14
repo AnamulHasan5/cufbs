@@ -34,7 +34,7 @@ async function DetailContent({ kind, params }: EditorialDetailProps): Promise<Re
           {detail.featured && (
             // Browser loads validated CMS URLs directly; no server-side proxy.
             // eslint-disable-next-line @next/next/no-img-element
-            <img src={detail.featured.src} alt={detail.featured.alt} referrerPolicy="no-referrer" style={{ maxWidth: "100%", height: "auto" }} />
+            <img src={detail.featured.src} alt={detail.featured.alt} width={detail.featured.width} height={detail.featured.height} referrerPolicy="no-referrer" style={{ maxWidth: "100%", height: "auto" }} />
           )}
           {renderEditorialHtml(detail.html, detail.base, detail.imageOrigins)}
         </div>

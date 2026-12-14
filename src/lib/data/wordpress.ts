@@ -139,7 +139,8 @@ function featuredImage(embedded: unknown, base: string, origins: readonly string
   const image = imageRow.safeParse(media.data["wp:featuredmedia"][0]);
   if (!image.success) return null;
   const url = approvedUrl(image.data.source_url, base, origins);
-  return url ? { src: url.href, alt: image.data.alt_text ?? "" } : null;
+  const size = dimensions.safeParse(image.data.media_details);
+  return url ? { src: url.href, alt: image.data.alt_text ?? "", ...(size.success ? size.data : {}) } : null;
 }
 
 export async function getEditorialDetail(kind: EditorialKind, id: string, {
